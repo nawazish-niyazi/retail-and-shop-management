@@ -1,6 +1,11 @@
-# 🛒 Retail & Shop Management System (POS)
+# 🛒 Retail & Shop Management System (POS) 🏷️
 
-A professional-grade Point of Sale (POS) system built with **Python (Tkinter)** and **SQLite**. This project is now fully portable and does not require any external database setup.
+[![Python](https://img.shields.io/badge/Python-3.8+-blue?logo=python&logoColor=white)](https://python.org)
+[![SQLite](https://img.shields.io/badge/SQLite-Database-lightgrey?logo=sqlite&logoColor=white)](https://sqlite.org)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+
+A premium, full-featured Point of Sale (POS) and Inventory Management System built for small to medium-sized retail businesses. Featuring a modern UI, portable SQLite database, automated stock tracking, and professional PDF invoice generation.
+
 
 ## 📊 Database Design (ERD)
 The system uses a local SQLite database for maximum portability:
